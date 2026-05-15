@@ -16,7 +16,16 @@ Flutter ile geliştirilmiş; kullanıcıların ürünleri görüntüleyebildiği
 - **Mimari:** Temiz ve modüler klasör yapısı (`models`, `screens`, `widgets`, `data`)
 
 ## 📸 Ekran Görüntüleri
-*(Buraya daha sonra uygulamanın ekran görüntülerini ekleyebilirsiniz.)*
+
+<p align="center">
+  <img src="screenshots/home.png" width="220" alt="Ana Sayfa"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/products.png" width="220" alt="Ürün Listesi"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/detail.png" width="220" alt="Ürün Detayı"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/cart.png" width="220" alt="Sepet"/>
+</p>
 
 ## 🚀 Kurulum
 
