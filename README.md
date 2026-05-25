@@ -12,6 +12,7 @@ Flutter ile geliştirilmiş; kullanıcıların ürünleri görüntüleyebildiği
 
 ## 🛠 Kullanılan Teknolojiler
 - **Framework:** Flutter & Dart
+- **Flutter Sürümü:** 3.10.7
 - **Durum Yönetimi (State Management):** Temel Flutter durum yönetimi
 - **Mimari:** Temiz ve modüler klasör yapısı (`models`, `screens`, `widgets`, `data`)
 
